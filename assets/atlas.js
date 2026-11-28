@@ -137,7 +137,7 @@ function makeSpatialFeatures() {
   const themeCount=id=>primaryPapers(id).length+' primary papers · '+connectedPapers(id).length+' connected';
   const districtCount=d=>[d.works.length?d.works.length+' '+(d.works.length===1?'output':'outputs'):'',toolsForDistrict(d.id).length?toolsForDistrict(d.id).length+' '+(toolsForDistrict(d.id).length===1?'tool':'tools'):''].filter(Boolean).join(' · ');
   const esc = value => String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
-  const publicationLine = w => [w.venueLabel||w.venue||'Venue not specified',w.year||'Year not specified',w.isShip?'Work in progress · '+w.typeLabel:'',w.preprint?'Preprint · not peer reviewed':''].filter(Boolean).join(' · ');
+  const publicationLine = w => [w.venueLabel||w.venue||'Venue not specified',w.year||'Year not specified',w.isShip?'Work in progress · '+w.typeLabel:'',w.preprint?'Preprint · not peer reviewed':'',w.hasCorrectionNotice?'Correction notice':''].filter(Boolean).join(' · ');
   const authorText = w => (w.authors||[]).map(a=>a.name).join('; ')||'Authors not specified';
   const citationText = w => w.title+'\n'+publicationLine(w)+'\n'+authorText(w);
   const citation = w => '<span class="ea-citation" data-citation-work="'+w.id+'"><span class="ea-citation-venue">'+esc(publicationLine(w))+'</span><span class="ea-citation-authors">'+(w.authors||[]).map(a=>/vorland/i.test(a.name)?'<strong>'+esc(a.name)+'</strong>':esc(a.name)).join('; ')+'</span></span>';

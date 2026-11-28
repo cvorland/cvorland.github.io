@@ -1910,6 +1910,7 @@
     "active": true,
     "preprint": false,
     "status": "Published",
+    "hasCorrectionNotice": false,
     "short": "A multivariate Bernoulli-based sampling method for multi-label data with application to meta-research",
     "takeaway": "Develops a multivariate Bernoulli sampling approach for research datasets in which records carry multiple overlapping labels.",
     "venueLabel": "Pattern Recognition",
@@ -3833,6 +3834,7 @@
     "active": true,
     "preprint": false,
     "status": "Published",
+    "hasCorrectionNotice": false,
     "short": "Keeping integrity checks inspectable",
     "takeaway": "Describes LLM-assisted tools and provenance records for producing transparent research-integrity assessments of clinical trials.",
     "venueLabel": "The Semantic Web – ISWC 2026",
@@ -10717,6 +10719,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Shaking the ladder",
     "takeaway": "Explores roughly one million model specifications to show how analytical choices change estimated associations between beef intake and coronary heart disease.",
     "venueLabel": "Critical reviews in food science and nutrition",
@@ -13934,6 +13937,7 @@
     "isPaper": false,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "An Analysis of Transparency, Rigor, Reproducibility, and Verifiability of Randomized Controlled Trials of Beef Consumption and Health Outcomes",
     "takeaway": "Evaluates whether randomized studies of beef consumption provide sufficiently rigorous, transparent, reproducible, and verifiable evidence.",
     "venueLabel": "Current Developments in Nutrition",
@@ -15670,6 +15674,7 @@
     "active": true,
     "preprint": false,
     "status": "Published",
+    "hasCorrectionNotice": false,
     "short": "From statements to shared materials",
     "takeaway": "Measures the availability of data and code in research supported by the Nathan Shock Centers.",
     "venueLabel": "Innovation in Aging",
@@ -15688,9 +15693,9 @@
     "type": "article",
     "venue": "npj Digital Medicine",
     "publisher": "Nature Portfolio",
-    "volume": null,
-    "issue": null,
-    "pages": null,
+    "volume": "9",
+    "issue": "1",
+    "pages": "905",
     "authors": [
       {
         "name": "Xiangji Ying",
@@ -16467,6 +16472,8 @@
     "source_names": [
       "OpenAlex",
       "Google Scholar",
+      "PubMed",
+      "PMC",
       "CV"
     ],
     "cv_numbers": [
@@ -17051,10 +17058,60 @@
         "oa_status": "gold",
         "license": "cc-by",
         "pdf_url": "https://www.nature.com/articles/s41746-026-03045-y_reference.pdf"
+      },
+      {
+        "kind": "open-access",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778191/",
+        "label": "Free full text (PMC)",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778191/",
+        "verification": "verified-public-full-text",
+        "evidence": "Complete final article XML retrieved; DOI, 18 ordered authors and publication date match the existing record. CC BY 4.0 license verified.",
+        "license": "CC-BY-4.0",
+        "retrieval_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13778191/fullTextXML",
+        "verified_at": "2026-11-28T19:09:17.753201+00:00"
+      },
+      {
+        "kind": "code",
+        "url": "https://github.com/xiying5/OutcomeCheck",
+        "label": "Code (OutcomeCheck)",
+        "doi": "10.5281/zenodo.24344066",
+        "doi_aliases": [
+          "10.5281/zenodo.24344065",
+          "10.5281/zenodo.24344066"
+        ],
+        "aliases": [
+          "https://doi.org/10.5281/zenodo.24344066",
+          "https://doi.org/10.5281/zenodo.24344065"
+        ],
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778191/",
+        "source_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778191/",
+          "https://api.osf.io/v2/nodes/2tyh3/",
+          "https://github.com/xiying5/OutcomeCheck",
+          "https://api.github.com/repos/xiying5/OutcomeCheck/git/trees/5aeae3438e4094fe1d3c634fd42233641fb371d5",
+          "https://zenodo.org/api/records/24344066"
+        ],
+        "evidence": "The article code-availability statement and associated OSF project explicitly link OutcomeCheck. The complete GitHub tree contains twelve executable-source notebooks, twelve prompt text files, and the validation-trial list. One notebook was downloaded and its nine code cells inspected as source without execution. The exact v1.0.0 Zenodo archive (18 November 2026, 108876 bytes) was downloaded and its MD5 verified; its contents include the notebooks and prompts. This verifies available implementation, not successful reproduction of study results.",
+        "verified_at": "2026-11-28T19:09:51.193218+00:00",
+        "verification": "explicit-article-link-and-actual-code-and-archive-inspection",
+        "association_confidence": "high",
+        "files": [
+          {
+            "name": "Step 2_Define_Compare_Metric_Type_Time.ipynb",
+            "url": "https://github.com/xiying5/OutcomeCheck/blob/5aeae3438e4094fe1d3c634fd42233641fb371d5/Step%202_Prompting/Step%202_Define_Compare_Metric_Type_Time.ipynb",
+            "source_url": "https://api.github.com/repos/xiying5/OutcomeCheck/git/blobs/7ae429b164a1ba3374267f1ce2d091d9b0f62932"
+          },
+          {
+            "name": "OutcomeCheck v1.0.0 archive",
+            "url": "https://doi.org/10.5281/zenodo.24344066",
+            "source_url": "https://zenodo.org/api/records/24344066",
+            "checksum": "md5:6ade93afff3e93f35705bdfc7dc602ae"
+          }
+        ]
       }
     ],
     "abstract_available": true,
-    "metadata_retrieved": "2026-09-11",
+    "metadata_retrieved": "2026-11-28T19:09:17.753201+00:00",
     "sources": [
       {
         "name": "OpenAlex",
@@ -17063,6 +17120,18 @@
         "doi": "10.1038/s41746-026-03045-y",
         "year": 2026,
         "openalex_id": "https://openalex.org/W7171703899"
+      },
+      {
+        "name": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43045732/",
+        "retrieved_at": "2026-11-28T19:09:17.753201+00:00",
+        "evidence": "Volume 9, issue 1, article 905; preserves the 29 July 2026 electronic publication date and 18-author order."
+      },
+      {
+        "name": "PMC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778191/",
+        "retrieved_at": "2026-11-28T19:09:17.753201+00:00",
+        "evidence": "Final full text, DOI/PMID/PMCID, CC BY 4.0 and linked data/code availability verified."
       },
       {
         "name": "OpenAlex",
@@ -18496,6 +18565,8 @@
         ]
       }
     ],
+    "pmid": "43045732",
+    "pmcid": "PMC13778191",
     "components": [
       {
         "catalog_id": "work-d4fe7a700404",
@@ -20381,6 +20452,7 @@
     "active": true,
     "preprint": false,
     "status": "Published",
+    "hasCorrectionNotice": false,
     "short": "Spotting changes in trial outcomes",
     "takeaway": "Evaluates an LLM-assisted method for detecting incomplete outcome definitions and outcome changes on ClinicalTrials.gov.",
     "venueLabel": "npj Digital Medicine",
@@ -25770,6 +25842,7 @@
     "active": true,
     "preprint": true,
     "status": "Preprint · not peer reviewed",
+    "hasCorrectionNotice": false,
     "short": "Assessments of Credibility in the Social and Behavioral Sciences",
     "takeaway": "Examines ways to assess the credibility, repeatability, and trustworthiness of findings in the social and behavioral sciences.",
     "venueLabel": "Open Science Framework",
@@ -26793,6 +26866,7 @@
     "isPaper": true,
     "active": true,
     "preprint": true,
+    "hasCorrectionNotice": false,
     "short": "Automated assessment of the trustworthiness of biomedical publications: a protocol for a scoping review",
     "takeaway": "Sets out a scoping review of automated methods for assessing the trustworthiness of biomedical publications.",
     "venueLabel": "MetaArXiv",
@@ -30241,6 +30315,7 @@
     "active": true,
     "preprint": false,
     "status": "Published",
+    "hasCorrectionNotice": false,
     "short": "Does the analysis compare the effects?",
     "takeaway": "In a sample of 200 behavioral and brain science papers claiming sex-dependent effects, 24% supplied appropriate statistical evidence supporting the claim.",
     "venueLabel": "Proceedings of the National Academy of Sciences of the United States of America",
@@ -32867,6 +32942,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Can nutrition findings be verified?",
     "takeaway": "Attempts to reproduce and verify studies of potato intake and colorectal cancer, finding that none of 18 included studies shared data publicly and that one study could be successfully verified.",
     "venueLabel": "Nutrition & diabetes",
@@ -35455,6 +35531,7 @@
     "active": true,
     "preprint": false,
     "status": "Published",
+    "hasCorrectionNotice": false,
     "short": "Guidance for defining outcomes in clinical trials",
     "takeaway": "Develops a structured approach for defining clinical-trial outcomes completely and consistently before trials begin.",
     "venueLabel": "PLOS Medicine",
@@ -37939,6 +38016,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Accounting for cages in lifespan studies",
     "takeaway": "Uses mouse lifespan data from the Interventions Testing Program to show how accounting for cage-level clustering and nesting can change statistical conclusions.",
     "venueLabel": "The journals of gerontology. Series A, Biological sciences and medical sciences",
@@ -51889,6 +51967,7 @@
     "active": true,
     "preprint": false,
     "status": "Published",
+    "hasCorrectionNotice": false,
     "short": "INSPECT-SR tool for assessing trustworthiness of randomised controlled trials",
     "takeaway": "Describes development of INSPECT-SR, a structured assessment tool and guidance for checking the trustworthiness of randomized trials considered for systematic reviews.",
     "venueLabel": "BMJ",
@@ -52067,7 +52146,7 @@
         }
       }
     ],
-    "title": "Lumping vs. Splitting Nutrients, Foods and Diet Patterns in Nutrition Research: Science Dialogue Mapping of Origins, Uses and Knowledge Gaps",
+    "title": "Lumping Compared with Splitting Nutrients, Foods, and Diet Patterns in Nutrition Research: Science Dialogue Mapping of Origins, Uses, and Knowledge Gaps",
     "doi": "10.1016/j.tjnut.2026.101932",
     "pmid": "42994694",
     "pmcid": null,
@@ -52224,15 +52303,19 @@
     "all_dois": [
       "10.1016/j.tjnut.2026.101932",
       "10.21203/rs.3.rs-8750254/v2",
-      "10.21203/rs.3.rs-8750254/v1"
+      "10.21203/rs.3.rs-8750254/v1",
+      "10.1016/j.cdnut.2026.108402"
     ],
-    "metadata_retrieved": "2026-11-14T09:16:38.113496+00:00",
+    "metadata_retrieved": "2026-11-28T19:09:17.753201+00:00",
     "source_names": [
       "Publisher",
       "PubMed",
+      "Crossref",
       "OpenAlex",
       "Google Scholar",
-      "Research Square manuscript"
+      "Research Square manuscript",
+      "Coauthor CV",
+      "Author confirmation"
     ],
     "sources": [
       {
@@ -52252,6 +52335,12 @@
         "year": 2026,
         "retrieved_at": "2026-11-14T09:16:38.113496+00:00",
         "evidence": "Exact full ordered byline, affiliations, PMID and electronic publication date; Crossref corroborates names, DOI and article number."
+      },
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1016/j.tjnut.2026.101932",
+        "retrieved_at": "2026-11-28T19:09:17.753201+00:00",
+        "evidence": "Final title rechecked in PubMed, Europe PMC and Crossref on 28 November 2026. Earlier preprint titles remain unchanged."
       },
       {
         "name": "OpenAlex",
@@ -52285,12 +52374,31 @@
         "year": 2026,
         "retrieved_at": "2026-11-14T09:16:38.113496+00:00",
         "evidence": "Actual Research Square manuscript title pages list nine ordered authors including Kelly A. Higgins fifth; generated covers and deposited metadata omitted her."
+      },
+      {
+        "name": "Coauthor CV",
+        "url": "https://andrewbrownphd.com/cv/",
+        "retrieved_at": "2026-11-28T19:10:57.635044+00:00",
+        "evidence": "Coauthor Andrew W. Brown CV supplies exact ordered eight-author initials and volume10 Supplement1 article108402 July2026. Full given names are corroborated by Crossref for its seven included authors and the already verified canonical final-paper byline; Colby identity and abstract-to-final association are owner-confirmed. No abstract-specific affiliations inferred."
+      },
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1016%2Fj.cdnut.2026.108402",
+        "retrieved_at": "2026-11-28T19:10:57.635044+00:00",
+        "evidence": "Exact DOI, title, venue, volume and month; conflicting indexed author list preserved separately."
+      },
+      {
+        "name": "Publisher",
+        "url": "https://api.elsevier.com/content/article/PII:S2475299126007675?httpAccept=text/xml",
+        "retrieved_at": "2026-11-28T19:10:57.635044+00:00",
+        "evidence": "Core article title, DOI and volume metadata. Full abstract text unavailable."
       }
     ],
     "metadata_provenance": {
       "date": "PubMed electronic publication date, not the month-level November 1 index default or November 5 license start",
       "authors": "PubMed full XML, with publisher-deposited Crossref punctuation and ORCID where available",
-      "license": "Crossref version-of-record CC BY 4.0 license; direct publisher HTML was blocked."
+      "license": "Crossref version-of-record CC BY 4.0 license; direct publisher HTML was blocked.",
+      "title": "Final title rechecked in PubMed, Europe PMC and Crossref on 28 November 2026. Earlier preprint titles remain unchanged."
     },
     "components": [
       {
@@ -53517,11 +53625,366 @@
           }
         ],
         "component_role": "preprint"
+      },
+      {
+        "title": "Lumping vs. Splitting Nutrients, Foods and Diet Patterns in Nutrition Research: Science Dialogue of Origins, Uses and Knowledge Gaps",
+        "doi": "10.1016/j.cdnut.2026.108402",
+        "year": 2026,
+        "date": "2026-07",
+        "date_precision": "month",
+        "type": "conference-abstract",
+        "venue": "Current Developments in Nutrition",
+        "volume": "10",
+        "issue": "Supplement 1",
+        "pages": "108402",
+        "article_number": "108402",
+        "publisher": "Elsevier BV",
+        "authors": [
+          {
+            "given": "Sabrina",
+            "family": "Ayoub-Charette",
+            "name": "Sabrina Ayoub-Charette",
+            "initials": "S",
+            "order": 1,
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "given": "Laura",
+            "family": "Chiavaroli",
+            "name": "Laura Chiavaroli",
+            "initials": "L",
+            "order": 2,
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "given": "Alexandra E.",
+            "family": "Cowan-Pyle",
+            "name": "Alexandra E. Cowan-Pyle",
+            "initials": "AE",
+            "order": 3,
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "given": "Josh",
+            "family": "Erndt-Marino",
+            "name": "Josh Erndt-Marino",
+            "initials": "J",
+            "order": 4,
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "given": "Kelly A.",
+            "family": "Higgins",
+            "name": "Kelly A. Higgins",
+            "initials": "KA",
+            "order": 5,
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "given": "Colby J.",
+            "family": "Vorland",
+            "name": "Colby J. Vorland",
+            "initials": "CJ",
+            "order": 6,
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "given": "Andrew W.",
+            "family": "Keitt",
+            "name": "Andrew W. Keitt",
+            "initials": "AW",
+            "order": 7,
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "given": "Andrew W.",
+            "family": "Brown",
+            "name": "Andrew W. Brown",
+            "initials": "AW",
+            "order": 8,
+            "affiliations": [],
+            "orcid": null
+          }
+        ],
+        "author_list_complete": true,
+        "url": "https://doi.org/10.1016/j.cdnut.2026.108402",
+        "abstract": null,
+        "abstract_available": false,
+        "all_dois": [
+          "10.1016/j.cdnut.2026.108402"
+        ],
+        "target_doi": "10.1016/j.tjnut.2026.101932",
+        "relationship": "conference-abstract-of",
+        "source_author_lists": [
+          {
+            "source": "Crossref",
+            "doi": "10.1016/j.cdnut.2026.108402",
+            "authors": [
+              {
+                "given": "Sabrina",
+                "family": "Ayoub-Charette",
+                "sequence": "first",
+                "affiliation": [],
+                "role": [
+                  {
+                    "vocabulary": "crossref",
+                    "role": "author"
+                  }
+                ]
+              },
+              {
+                "given": "Andrew W",
+                "family": "Brown",
+                "sequence": "additional",
+                "affiliation": [],
+                "role": [
+                  {
+                    "vocabulary": "crossref",
+                    "role": "author"
+                  }
+                ]
+              },
+              {
+                "given": "Laura",
+                "family": "Chiavaroli",
+                "sequence": "additional",
+                "affiliation": [],
+                "role": [
+                  {
+                    "vocabulary": "crossref",
+                    "role": "author"
+                  }
+                ]
+              },
+              {
+                "given": "Alexandra E",
+                "family": "Cowan-Pyle",
+                "sequence": "additional",
+                "affiliation": [],
+                "role": [
+                  {
+                    "vocabulary": "crossref",
+                    "role": "author"
+                  }
+                ]
+              },
+              {
+                "given": "Josh",
+                "family": "Erndt-Marino",
+                "sequence": "additional",
+                "affiliation": [],
+                "role": [
+                  {
+                    "vocabulary": "crossref",
+                    "role": "author"
+                  }
+                ]
+              },
+              {
+                "given": "Kelly A",
+                "family": "Higgins",
+                "sequence": "additional",
+                "affiliation": [],
+                "role": [
+                  {
+                    "vocabulary": "crossref",
+                    "role": "author"
+                  }
+                ]
+              },
+              {
+                "given": "Andrew W",
+                "family": "Keitt",
+                "sequence": "additional",
+                "affiliation": [],
+                "role": [
+                  {
+                    "vocabulary": "crossref",
+                    "role": "author"
+                  }
+                ]
+              }
+            ],
+            "status": "conflicting-indexed-list-preserved"
+          },
+          {
+            "source": "Andrew W. Brown CV",
+            "url": "https://andrewbrownphd.com/cv/",
+            "ordered_citation": "Ayoub-Charette S, Chiavaroli L, Cowan-Pyle AE, Erndt-Marino J, Higgins KA, Vorland CJ, Keitt AW, Brown AW.",
+            "authors": [
+              {
+                "given": "Sabrina",
+                "family": "Ayoub-Charette",
+                "name": "Sabrina Ayoub-Charette",
+                "initials": "S",
+                "order": 1,
+                "affiliations": [],
+                "orcid": null
+              },
+              {
+                "given": "Laura",
+                "family": "Chiavaroli",
+                "name": "Laura Chiavaroli",
+                "initials": "L",
+                "order": 2,
+                "affiliations": [],
+                "orcid": null
+              },
+              {
+                "given": "Alexandra E.",
+                "family": "Cowan-Pyle",
+                "name": "Alexandra E. Cowan-Pyle",
+                "initials": "AE",
+                "order": 3,
+                "affiliations": [],
+                "orcid": null
+              },
+              {
+                "given": "Josh",
+                "family": "Erndt-Marino",
+                "name": "Josh Erndt-Marino",
+                "initials": "J",
+                "order": 4,
+                "affiliations": [],
+                "orcid": null
+              },
+              {
+                "given": "Kelly A.",
+                "family": "Higgins",
+                "name": "Kelly A. Higgins",
+                "initials": "KA",
+                "order": 5,
+                "affiliations": [],
+                "orcid": null
+              },
+              {
+                "given": "Colby J.",
+                "family": "Vorland",
+                "name": "Colby J. Vorland",
+                "initials": "CJ",
+                "order": 6,
+                "affiliations": [],
+                "orcid": null
+              },
+              {
+                "given": "Andrew W.",
+                "family": "Keitt",
+                "name": "Andrew W. Keitt",
+                "initials": "AW",
+                "order": 7,
+                "affiliations": [],
+                "orcid": null
+              },
+              {
+                "given": "Andrew W.",
+                "family": "Brown",
+                "name": "Andrew W. Brown",
+                "initials": "AW",
+                "order": 8,
+                "affiliations": [],
+                "orcid": null
+              }
+            ],
+            "status": "reviewed-component-byline"
+          }
+        ],
+        "catalog_id": "work-c1853ed006b9",
+        "classification": {
+          "primary": "transparency",
+          "themes": [
+            "transparency",
+            "nutrition"
+          ],
+          "subthemes": [
+            "transparency-choices",
+            "nutrition-diet"
+          ],
+          "applications": [
+            "Nutrition",
+            "Diet definitions"
+          ],
+          "summary": "Conference abstract associated with the published Lumping/Splitting research.",
+          "study_group": "nutrition-lumping",
+          "relationship": "conference-abstract-of",
+          "target_doi": "10.1016/j.tjnut.2026.101932",
+          "confidence": "high",
+          "note": "Author-confirmed completed conference component; not a separate ongoing project.",
+          "openalex_id": "https://openalex.org/W7160041685",
+          "id": "W7160041685",
+          "type": "conference-abstract",
+          "classification_basis": "Editorial judgment based on the saved title and abstract, with stated exceptions; not an OpenAlex subject label.",
+          "source_urls": [
+            "https://andrewbrownphd.com/cv/",
+            "https://api.crossref.org/works/10.1016%2Fj.cdnut.2026.108402",
+            "https://api.elsevier.com/content/article/PII:S2475299126007675?httpAccept=text/xml"
+          ],
+          "counting_note": "Distinct public output; count according to its output type, not automatically as a journal paper.",
+          "primarySubtheme": "transparency-choices",
+          "rationale": "Makes nutrition-research arguments, assumptions, and knowledge gaps explicit through science dialogue mapping.",
+          "sourceUrl": "https://doi.org/10.1016/j.cdnut.2026.108402"
+        },
+        "cv_ids": [],
+        "cv_numbers": [],
+        "scholar_entries": [],
+        "open_science": [],
+        "related": [],
+        "versions": [],
+        "source_names": [
+          "Crossref",
+          "Publisher",
+          "Coauthor CV",
+          "Author confirmation"
+        ],
+        "sources": [
+          {
+            "name": "Coauthor CV",
+            "url": "https://andrewbrownphd.com/cv/",
+            "retrieved_at": "2026-11-28T19:10:57.635044+00:00",
+            "evidence": "Coauthor Andrew W. Brown CV supplies exact ordered eight-author initials and volume10 Supplement1 article108402 July2026. Full given names are corroborated by Crossref for its seven included authors and the already verified canonical final-paper byline; Colby identity and abstract-to-final association are owner-confirmed. No abstract-specific affiliations inferred."
+          },
+          {
+            "name": "Crossref",
+            "url": "https://api.crossref.org/works/10.1016%2Fj.cdnut.2026.108402",
+            "retrieved_at": "2026-11-28T19:10:57.635044+00:00",
+            "evidence": "Exact DOI, title, venue, volume and month; conflicting indexed author list preserved separately."
+          },
+          {
+            "name": "Publisher",
+            "url": "https://api.elsevier.com/content/article/PII:S2475299126007675?httpAccept=text/xml",
+            "retrieved_at": "2026-11-28T19:10:57.635044+00:00",
+            "evidence": "Core article title, DOI and volume metadata. Full abstract text unavailable."
+          }
+        ],
+        "metadata_retrieved": "2026-11-28T19:10:57.635044+00:00",
+        "metadata_provenance": {
+          "source_urls": [
+            "https://andrewbrownphd.com/cv/",
+            "https://api.crossref.org/works/10.1016%2Fj.cdnut.2026.108402",
+            "https://api.elsevier.com/content/article/PII:S2475299126007675?httpAccept=text/xml"
+          ],
+          "citation_basis": "Coauthor Andrew W. Brown CV supplies exact ordered eight-author initials and volume10 Supplement1 article108402 July2026. Full given names are corroborated by Crossref for its seven included authors and the already verified canonical final-paper byline; Colby identity and abstract-to-final association are owner-confirmed. No abstract-specific affiliations inferred.",
+          "byline_conflict": "Crossref lists seven authors, omitting Colby and placing Brown second. Preserve that exact source list as conflicting provenance; do not overwrite the reviewed eight-author display list. The final paper has nine authors including Caitlin D. DeVore; do not copy that nine-author list onto this abstract.",
+          "date_basis": "Crossref published-print gives [2026,7]; CV says July2026. Elsevier coverDate2026-07-31 is an issue cover date, not evidence for a precise publication day. License-start dates are not publication dates.",
+          "text_gap": "ScienceDirect403; public Elsevier API supplies core metadata only, without authors/abstract. Crossref has no abstract. Owner resolves association, not missing abstract text.",
+          "retrieved_at": "2026-11-28T19:09:51.193218+00:00"
+        },
+        "metadata_notes": [
+          "Abstract authorship and association with the final Lumping paper confirmed by Colby Vorland on 28 November 2026. The eight-author order follows the coauthor CV; the journal article has a separate nine-author byline."
+        ],
+        "component_role": "conference-abstract"
       }
     ],
     "merged_catalog_ids": [
       "work-c41dea3952dd",
-      "version-a9d6dc5cf03c"
+      "version-a9d6dc5cf03c",
+      "work-c1853ed006b9"
     ],
     "source_author_lists": [
       {
@@ -54177,6 +54640,177 @@
             "orcid": "0000-0002-1758-8205"
           }
         ]
+      },
+      {
+        "source": "Crossref",
+        "doi": "10.1016/j.cdnut.2026.108402",
+        "authors": [
+          {
+            "given": "Sabrina",
+            "family": "Ayoub-Charette",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Andrew W",
+            "family": "Brown",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Laura",
+            "family": "Chiavaroli",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Alexandra E",
+            "family": "Cowan-Pyle",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Josh",
+            "family": "Erndt-Marino",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Kelly A",
+            "family": "Higgins",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Andrew W",
+            "family": "Keitt",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "status": "conflicting-indexed-list-preserved"
+      },
+      {
+        "source": "Andrew W. Brown CV",
+        "url": "https://andrewbrownphd.com/cv/",
+        "ordered_citation": "Ayoub-Charette S, Chiavaroli L, Cowan-Pyle AE, Erndt-Marino J, Higgins KA, Vorland CJ, Keitt AW, Brown AW.",
+        "authors": [
+          {
+            "given": "Sabrina",
+            "family": "Ayoub-Charette",
+            "name": "Sabrina Ayoub-Charette",
+            "initials": "S",
+            "order": 1,
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "given": "Laura",
+            "family": "Chiavaroli",
+            "name": "Laura Chiavaroli",
+            "initials": "L",
+            "order": 2,
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "given": "Alexandra E.",
+            "family": "Cowan-Pyle",
+            "name": "Alexandra E. Cowan-Pyle",
+            "initials": "AE",
+            "order": 3,
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "given": "Josh",
+            "family": "Erndt-Marino",
+            "name": "Josh Erndt-Marino",
+            "initials": "J",
+            "order": 4,
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "given": "Kelly A.",
+            "family": "Higgins",
+            "name": "Kelly A. Higgins",
+            "initials": "KA",
+            "order": 5,
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "given": "Colby J.",
+            "family": "Vorland",
+            "name": "Colby J. Vorland",
+            "initials": "CJ",
+            "order": 6,
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "given": "Andrew W.",
+            "family": "Keitt",
+            "name": "Andrew W. Keitt",
+            "initials": "AW",
+            "order": 7,
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "given": "Andrew W.",
+            "family": "Brown",
+            "name": "Andrew W. Brown",
+            "initials": "AW",
+            "order": 8,
+            "affiliations": [],
+            "orcid": null
+          }
+        ],
+        "status": "reviewed-component-byline"
       }
     ],
     "id": "work-c41dea3952dd",
@@ -54199,11 +54833,12 @@
     "active": true,
     "preprint": false,
     "status": "Published",
-    "short": "Lumping vs. Splitting Nutrients, Foods and Diet Patterns in Nutrition Research: Science Dialogue Mapping of Origins, Uses and Knowledge Gaps",
+    "hasCorrectionNotice": false,
+    "short": "Lumping Compared with Splitting Nutrients, Foods, and Diet Patterns in Nutrition Research: Science Dialogue Mapping of Origins, Uses, and Knowledge Gaps",
     "takeaway": "Maps how nutrition research groups or separates nutrients, foods, and dietary patterns and where important knowledge gaps remain.",
     "venueLabel": "The Journal of Nutrition",
     "isShip": false,
-    "componentCount": 1,
+    "componentCount": 2,
     "role": "Coauthor",
     "n": "014"
   },
@@ -55212,6 +55847,7 @@
     "active": true,
     "preprint": false,
     "status": "Published",
+    "hasCorrectionNotice": false,
     "short": "Mislabeling and inappropriate analysis render interpretations from \"The effect of the participatory heat education and awareness tools (HEAT) intervention on agricultural worker physiological heat strain: results from a parallel, comparison, group randomized study\" unreliable",
     "takeaway": "Challenges the labeling and analysis of a heat-education intervention study in agricultural workers and argues that its interpretations are unreliable.",
     "venueLabel": "BMC public health",
@@ -63573,6 +64209,7 @@
     "active": true,
     "preprint": false,
     "status": "Published",
+    "hasCorrectionNotice": false,
     "short": "Nourish the mind: protocol for an umbrella review on nutrients and bioactive food components supporting brain health across the lifespan",
     "takeaway": "Describes a planned umbrella review of nutrients and bioactive food components in relation to brain health across the lifespan.",
     "venueLabel": "Systematic reviews",
@@ -64014,7 +64651,8 @@
     "source_names": [
       "PubMed",
       "OpenAlex",
-      "Google Scholar"
+      "Google Scholar",
+      "Publisher"
     ],
     "cv_numbers": [],
     "cv_ids": [],
@@ -64540,23 +65178,32 @@
         "url": "https://doi.org/10.2196/43537",
         "label": "Published protocol",
         "evidence": "The article references the JMIR publication describing the two STAR-NUT meta-research protocols; the systematic-review component matches this study.",
-        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/None/",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10131600/",
         "verification": "verified-linked-protocol-publication",
-        "verified_at": "2026-09-11"
+        "verified_at": "2026-11-28T19:09:17.753201+00:00"
       },
       {
         "kind": "registration",
         "url": "https://osf.io/ztfyx/",
         "label": "Study registration",
         "evidence": "The linked JMIR protocol identifies ZTFYX as the registration for the nutrition systematic-review meta-research. The public OSF record describes that same study.",
-        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/None/",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10131600/",
         "verification": "verified-public-registration-record",
         "repository_metadata_url": "https://api.osf.io/v2/registrations/ztfyx/",
-        "verified_at": "2026-09-11"
+        "verified_at": "2026-11-28T19:09:17.753201+00:00"
+      },
+      {
+        "kind": "materials",
+        "url": "https://academic.oup.com/nutritionreviews/advance-article/doi/10.1093/nutrit/nuag177/9121052",
+        "label": "Corrected supplementary material",
+        "source_url": "https://academic.oup.com/nutritionreviews/advance-article/doi/10.1093/nutrit/nuag177/9121052",
+        "verification": "verified-publisher-file-download-and-inspection",
+        "evidence": "Publisher notice explicitly replaces the incorrect file; downloaded 39-page PDF matches the target review and contains search strategy, adherence tables and included-review list.",
+        "verified_at": "2026-11-28"
       }
     ],
     "abstract_available": true,
-    "metadata_retrieved": "2026-09-11",
+    "metadata_retrieved": "2026-11-28T19:09:17.753201+00:00",
     "sources": [
       {
         "name": "PubMed",
@@ -64582,6 +65229,18 @@
         "year": 2026,
         "retrieved_at": "2026-10-10T21:31:17.509633+00:00",
         "evidence": "Refreshed full PubMed XML supplies the missing identifiers or bibliographic fields."
+      },
+      {
+        "name": "Publisher",
+        "url": "https://academic.oup.com/nutritionreviews/advance-article/doi/10.1093/nutrit/nuag177/9121052",
+        "retrieved_at": "2026-11-28T19:09:17.753201+00:00",
+        "evidence": "The publisher reports that the Supplementary data section supplied an incorrect file and that the correct supplementary material has now been included. The notice does not state changes to study results or a retraction."
+      },
+      {
+        "name": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43076069/",
+        "retrieved_at": "2026-11-28T19:09:17.753201+00:00",
+        "evidence": "Reciprocal ErratumIn/ErratumFor links establish the correction relationship. Notice has no independent byline."
       }
     ],
     "source_author_lists": [
@@ -66101,6 +66760,34 @@
         ]
       }
     ],
+    "correction_notices": [
+      {
+        "relationship": "correction-of",
+        "target_doi": "10.1093/nutrit/nuaf218",
+        "target_pmid": "41556351",
+        "title": "Correction to: Reporting Completeness of Systematic Reviews of Nutrition or Diet-Related Randomised Controlled Trials: A Meta-Research on Adherence to PRISMA Items.",
+        "doi": "10.1093/nutrit/nuag177",
+        "pmid": "43076069",
+        "year": 2026,
+        "date": "2026-11-23",
+        "venue": "Nutrition Reviews",
+        "volume": null,
+        "issue": null,
+        "article_number": "nuag177",
+        "authors": [],
+        "byline_status": "No independent authors credited in PubMed or publisher notice; original article authors appear only in the cited target citation. Do not copy those authors into this notice.",
+        "publication_type": "Published Erratum",
+        "source_urls": [
+          "https://academic.oup.com/nutritionreviews/advance-article/doi/10.1093/nutrit/nuag177/9121052",
+          "https://pubmed.ncbi.nlm.nih.gov/43076069/"
+        ],
+        "reciprocal_pubmed_relationships_verified": true,
+        "scope": "The publisher reports that the Supplementary data section supplied an incorrect file and that the correct supplementary material has now been included. The notice does not state changes to study results or a retraction.",
+        "verification": "PubMed reciprocal ErratumIn/ErratumFor and OUP full notice; corrected actual supplement downloaded and visually inspected."
+      }
+    ],
+    "status_note": "Publisher correction (23 November 2026): an incorrect supplementary file was replaced with the correct material.",
+    "accessible_context_url": "https://academic.oup.com/nutritionreviews/advance-article/doi/10.1093/nutrit/nuag177/9121052",
     "components": [],
     "merged_catalog_ids": [
       "work-9223a0b89e79"
@@ -66125,7 +66812,8 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
-    "status": "Published",
+    "status": "Published · Correction notice",
+    "hasCorrectionNotice": true,
     "short": "Can a systematic review be inspected?",
     "takeaway": "Assesses reporting in 100 nutrition-related systematic reviews with meta-analysis and finds mean completeness of 53.2% across the study’s reporting checklist.",
     "venueLabel": "Nutrition reviews",
@@ -66700,6 +67388,7 @@
     "active": true,
     "preprint": false,
     "status": "Research project",
+    "hasCorrectionNotice": false,
     "short": "Reproducibility Analysis of Wood et al., 2023",
     "takeaway": "Shares analytical code and output used to reproduce and verify selected results of a blueberry trial in older adults.",
     "venueLabel": "OSF Preprints (OSF Preprints)",
@@ -69925,6 +70614,7 @@
     "active": true,
     "preprint": false,
     "status": "Published",
+    "hasCorrectionNotice": false,
     "short": "SPIRIT-CONSORT-ELM: element-level annotated dataset and large language model approach for assessing randomized controlled trial reporting",
     "takeaway": "Develops detailed reporting annotations and an evidence-retrieval plus language-model pipeline to assess whether trial protocols and results report individual SPIRIT and CONSORT elements.",
     "venueLabel": "npj Digital Medicine",
@@ -71795,6 +72485,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Better methods for aging research",
     "takeaway": "Reviews established and emerging statistical methods for aging research, including lifespan analysis, aging clocks, treatment heterogeneity, and dependent observations.",
     "venueLabel": "Annual review of statistics and its application",
@@ -74409,6 +75100,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Use as directed? A comparison of software tools intended to check rigor and transparency of published work",
     "takeaway": "Compares 11 automated tools across nine rigor and transparency criteria to identify where individual tools or combinations perform best.",
     "venueLabel": "PloS one",
@@ -75114,6 +75806,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "When observations share a cage",
     "takeaway": "Explains how shared cages, litters, and cell cultures create dependent observations and outlines study designs and analyses that account for them.",
     "venueLabel": "Nature metabolism",
@@ -84122,6 +84815,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Which integrity checks are useful?",
     "takeaway": "Applies candidate trustworthiness checks to 95 trials in 50 Cochrane reviews to evaluate their feasibility and impact, while identifying checks that were difficult to interpret or perform.",
     "venueLabel": "Journal of clinical epidemiology",
@@ -85335,6 +86029,7 @@
     "active": true,
     "preprint": false,
     "status": "Research project",
+    "hasCorrectionNotice": false,
     "short": "CONSORT-nut",
     "takeaway": "The public development and dissemination workspace for the CONSORT-nut extension to trial-reporting guidance.",
     "venueLabel": "OSF Preprints (OSF Preprints)",
@@ -90528,6 +91223,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Describing the landscape of nutrition- and diet-related randomized controlled trials: metaresearch study of protocols published between 2012 and 2022",
     "takeaway": "Maps 1,068 published nutrition-trial protocols, describing their intervention designs, transparency practices, and use of reporting guidelines.",
     "venueLabel": "The American journal of clinical nutrition",
@@ -92462,6 +93158,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "No compelling evidence of sex differences in brain maturation during COVID-19 lockdowns when the sexes are compared statistically",
     "takeaway": "Reassesses reported sex differences in brain maturation during COVID-19 lockdowns and argues that direct statistical comparison does not provide compelling evidence for the claimed difference.",
     "venueLabel": "Proceedings of the National Academy of Sciences of the United States of America",
@@ -95764,6 +96461,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "An evidence base for assessment",
     "takeaway": "Introduces an expert-annotated corpus of 200 trial publications and language-processing models for recognizing SPIRIT and CONSORT reporting items.",
     "venueLabel": "Scientific data",
@@ -97503,6 +98201,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Adjusting for covariates representing potential confounders, mediators, or competing predictors in the presence of measurement error: Dispelling a potential misapprehension and insights for optimal study design with nutritional epidemiology examples",
     "takeaway": "Uses mathematical derivations and simulations to examine how measurement error changes the consequences of adjusting for covariates in observational studies.",
     "venueLabel": "F1000Research",
@@ -97714,6 +98413,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Failure to account for clustering and nesting renders results unreliable in “Body Mass Index and Gut Microbiome: A Cluster-Randomized, Controlled, Pilot Feasibility Study.\" [Letter to the Editor]",
     "takeaway": null,
     "venueLabel": "Childhood Obesity",
@@ -100658,6 +101358,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Fetal sex effects on maternal health can now be tested via randomization: A first-in-class illustration in cows on glucoregulatory outcomes",
     "takeaway": "Demonstrates randomized assignment of fetal sex in dairy cows as a way to test causal effects on maternal glucose regulation.",
     "venueLabel": "Theriogenology",
@@ -101927,6 +102628,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Individually randomized trial mislabeled as a cluster-randomized trial. Comment on: \"Effectiveness of wearable technology to optimize youth soccer players' off-training behaviour and training responses: a cluster-randomized trial\"",
     "takeaway": "Identifies a youth soccer study as individually randomized despite its description as a cluster-randomized trial.",
     "venueLabel": "Science & medicine in football",
@@ -103790,6 +104492,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "What does controlling for a variable mean?",
     "takeaway": "Explains twelve recurring mistakes and misconceptions about covariate adjustment, measurement error, confounding, and interpretation in observational research.",
     "venueLabel": "eLife",
@@ -105873,6 +106576,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Where did the trial results go?",
     "takeaway": "Investigates registered trials with published protocols and estimates that 36% in the target population lacked published main results, using a weighted analysis.",
     "venueLabel": "JAMA network open",
@@ -108950,6 +109654,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Are nutrition trial plans fully reported?",
     "takeaway": "Audits 200 nutrition-related trial protocols and finds mean reporting completeness of 52.0% across combined SPIRIT and TIDieR assessment items.",
     "venueLabel": "Clinical nutrition (Edinburgh, Scotland)",
@@ -111835,6 +112540,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Teaching models to check reporting",
     "takeaway": "Develops and compares text-classification approaches for identifying whether randomized-trial publications report individual CONSORT checklist items.",
     "venueLabel": "Scientific reports",
@@ -118496,6 +119202,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "The efficacy of sleep lifestyle interventions for the management of overweight or obesity in children: a systematic review and meta-analysis",
     "takeaway": "Reviews sleep-focused lifestyle interventions for children with overweight or obesity and finds mixed evidence, with few studies isolating the contribution of sleep.",
     "venueLabel": "BMC public health",
@@ -121053,6 +121760,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "The Third Annual Symposium of the Midwest Aging Consortium",
     "takeaway": "Summarizes research presented at the Midwest Aging Consortium symposium on aging biology, metabolism, immune function, senescence, and sex differences.",
     "venueLabel": "The journals of gerontology. Series A, Biological sciences and medical sciences",
@@ -121536,6 +122244,7 @@
     "active": true,
     "preprint": false,
     "status": "Research project",
+    "hasCorrectionNotice": false,
     "short": "Tools to Assess Randomized Trials and Systematic Reviews",
     "takeaway": "A public workspace concerning tools for assessing randomized trials and systematic reviews.",
     "venueLabel": "OSF Preprints (OSF Preprints)",
@@ -122200,6 +122909,7 @@
     "active": true,
     "preprint": false,
     "status": "Research project",
+    "hasCorrectionNotice": false,
     "short": "Aim 5 - Ghrelin agonist longevity outcome in male mice",
     "takeaway": "Provides data and analytic code supporting a study of a ghrelin agonist and longevity in male mice.",
     "venueLabel": "OSF Preprints (OSF Preprints)",
@@ -127132,6 +127842,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Completeness of Reporting in Diet- and Nutrition-Related Randomized Controlled Trials and Systematic Reviews With Meta-Analysis: Protocol for 2 Independent Meta-Research Studies",
     "takeaway": "Sets out two meta-research studies to assess reporting completeness, reproducible practices, and spin in nutrition trials and systematic reviews.",
     "venueLabel": "JMIR research protocols",
@@ -128536,6 +129247,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Corrected analysis of \"the effects of bright light treatment on affective symptoms in people with dementia: a 24-week cluster randomized controlled trial\" that accounts for clustering and nesting verifies conclusions",
     "takeaway": "Reanalyzes a bright-light intervention trial in people with dementia using methods that account for clustering and nesting, verifying the original conclusions.",
     "venueLabel": "BMC psychiatry",
@@ -130184,6 +130896,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Determination of sex differences requires formal test for differences: Comment on \"lipoprotein-subclass particle numbers in children with abdominal obesity\"",
     "takeaway": "Explains that claims of sex differences in lipoprotein measures among children with abdominal obesity require a formal statistical test of the difference.",
     "venueLabel": "Pediatrics international : official journal of the Japan Pediatric Society",
@@ -131412,6 +132125,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Ignoring Clustering and Nesting Effects Are Invalid Analysis Choices in a Trial with Clustered Data in Trials Testing Causal Effects. Re: \"Impact of a Montessori-Based Nutrition Program on Children's Knowledge and Eating Behaviors\"",
     "takeaway": "Explains why a classroom-based nutrition trial requires analysis that accounts for its clustered design before its reported effects can be supported.",
     "venueLabel": "The Journal of school health",
@@ -132889,6 +133603,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Inappropriate Analysis of a Cluster Randomized Controlled Trial Due to Not Accounting for Nesting and Clustering: Comment on \"A Home-Based Dyadic Music-with-Movement Intervention for People with Dementia and Caregivers: A Hybrid Type 2 Cluster-Randomized Effectiveness-Implementation Design\" [Letter]",
     "takeaway": "Identifies failure to account for nesting and clustering in the analysis of a music-with-movement intervention for people with dementia and their caregivers.",
     "venueLabel": "Clinical interventions in aging",
@@ -134049,6 +134764,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Incorrectly Labeled Randomized Study and Inappropriate Within-Group Comparisons in: \"Effectiveness of Home Gardening in Improving Food Security and Health in Chacraseca, Nicaragua: A Pilot Study\"",
     "takeaway": "Challenges the claimed randomization and use of within-group comparisons in a home-gardening study of food security and health in Nicaragua.",
     "venueLabel": "Journal of health care for the poor and underserved",
@@ -135114,6 +135830,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Only one cluster per condition is an invalid design for a cluster randomized trial and should be re-labeled a quasi-experimental study. Response to: \"Effect of behavioral activation on time and frequency domain heart rate variability in older adults with subthreshold depression: a cluster randomized controlled trial in Thailand\"",
     "takeaway": "Explains why assigning only one cluster to each condition prevents separation of treatment and cluster effects in a behavioral-activation study of older adults.",
     "venueLabel": "BMC psychiatry",
@@ -136402,6 +137119,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Reanalysis Accounting for Clustering and Nesting Overturns Conclusions in: \"Watching TV Cooking Programs: Effects on Actual Food Intake Among Children\"",
     "takeaway": "Reports that accounting for clustering and nesting changes conclusions from a study of television cooking programs and children’s food intake.",
     "venueLabel": "Journal of nutrition education and behavior",
@@ -138630,6 +139348,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Toward more rigorous and informative nutritional epidemiology: The rational space between dismissal and defense of the status quo",
     "takeaway": "Summarizes recommendations from a workshop on strengthening nutritional epidemiology through better designs, measurements, analyses, and reporting.",
     "venueLabel": "Critical reviews in food science and nutrition",
@@ -139619,6 +140338,18 @@
           "Code for Corrected Analysis of the PLoS ONE paper by Mietus-Snyder et al.08.31.2021.sas"
         ],
         "verified_at": "2026-09-11"
+      },
+      {
+        "kind": "materials",
+        "url": "https://journals.plos.org/plosone/article/peerReview?id=10.1371/journal.pone.0275242",
+        "label": "Peer review history",
+        "evidence": "The complete publisher peer-review history was retrieved and inspected. It contains five editorial decisions/acceptance letters and three author responses dated 2021–2022, including anonymous referee reports within the 5 August 2022 decision. These are associated materials of the existing paper, not eight new authored research outputs.",
+        "source_url": "https://journals.plos.org/plosone/article/peerReview?id=10.1371/journal.pone.0275242",
+        "verification": "verified-publisher-peer-review-history",
+        "verified_at": "2026-11-28",
+        "verified_files": [
+          "Publisher HTML with eight DOI-identified history entries"
+        ]
       }
     ],
     "abstract_available": true,
@@ -140034,6 +140765,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Accounting for the clustering and nesting effects verifies most conclusions. Corrected analysis of: \"Randomized nutrient bar supplementation improves exercise-associated changes in plasma metabolome in adolescents and adult family members at cardiometabolic risk\"",
     "takeaway": "Reanalyzes a nutrient-bar trial with models that account for household clustering and nesting, finding that most conclusions remain unchanged.",
     "venueLabel": "PloS one",
@@ -142508,6 +143240,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Acute High Dietary Phosphorus Following Low-Phosphorus Diet Acclimation Does Not Enhance Intestinal Fractional Phosphorus Absorption in Nephrectomized Male Rats",
     "takeaway": "Tests whether a high-phosphorus meal after a low-phosphorus diet increases intestinal absorption in male rats with reduced kidney function, finding no enhanced absorption efficiency.",
     "venueLabel": "JBMR plus",
@@ -142965,6 +143698,7 @@
     "isPaper": false,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Correcting the description of the design to quasi-experimental instead of cluster-randomized: Corrigendum to “Effect of school-based interventions on body composition of grade-4 children from lower socioeconomic communities in Gqeberha, South Africa”",
     "takeaway": null,
     "venueLabel": "South African Journal of Child Health",
@@ -144025,6 +144759,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Errors in Analyses and Undisclosed Methods Render Meta-Analysis Irreproducible: A Second Comment on \"Effects of Flaxseed Interventions on Circulating Inflammatory Biomarkers: A Systematic Review and Meta-Analysis of Randomized Controlled Trials\"",
     "takeaway": "Identifies analysis errors and undisclosed methods that prevent reproduction of a meta-analysis of flaxseed interventions and inflammatory biomarkers.",
     "venueLabel": "Advances in nutrition (Bethesda, Md.)",
@@ -146151,6 +146886,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "From Model Organisms to Humans, the Opportunity for More Rigor in Methodologic and Statistical Analysis, Design, and Interpretation of Aging and Senescence Research",
     "takeaway": "Reviews recurring design, statistical, and interpretation problems in aging research and offers recommendations for more rigorous studies.",
     "venueLabel": "The journals of gerontology. Series A, Biological sciences and medical sciences",
@@ -147960,6 +148696,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Where automation can help peer review",
     "takeaway": "Discusses how automated screening can support authors, editors, and reviewers while preserving the role of expert judgment in assessing scientific work.",
     "venueLabel": "BMC research notes",
@@ -148874,6 +149611,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Letter to the editor regarding the article entitled “School physical education-based reinforced program through moderate-to-vigorous physical activity improves and maintains school children's cardiorespiratory fitness: A cluster-randomized controlled trial”",
     "takeaway": "Questions statistical or design aspects of a school-based cluster-randomized physical-education trial.",
     "venueLabel": "Science & Sports",
@@ -151209,6 +151947,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Mixed Random and Nonrandom Allocation, and Group Randomization Have Been Mislabeled and Misanalysed, Necessitating Reanalysis. Comment on Conner et al. KiwiC for Vitality: Results of a Randomized Placebo-Controlled Trial Testing the Effects of Kiwifruit or Vitamin C Tablets on Vitality in Adults with Low Vitamin C Levels. Nutrients 2020, 12, 2898",
     "takeaway": "Argues that mixed random and nonrandom allocation and group assignment in a kiwifruit and vitamin C trial were mislabeled and require reanalysis.",
     "venueLabel": "Nutrients",
@@ -153445,6 +154184,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Protocol for a meta-research study of protocols for diet or nutrition-related trials published in indexed journals: general aspects of study design, rationale and reporting limitations",
     "takeaway": "Describes a planned audit of nutrition-trial protocols to map their study designs and assess reporting against SPIRIT and TIDieR guidance.",
     "venueLabel": "BMJ open",
@@ -154526,6 +155266,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Randomisation can do many things - but it cannot \"fail\"",
     "takeaway": "Explains misconceptions about randomization and why an unexpected allocation outcome does not mean the randomization procedure failed.",
     "venueLabel": "Significance (Oxford, England)",
@@ -159787,6 +160528,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Randomization, design and analysis for interdependency in aging research: no person or mouse is an island",
     "takeaway": "Explains how interdependence between study participants or animals affects randomized designs and offers approaches to improve analysis in aging research.",
     "venueLabel": "Nature aging",
@@ -161090,6 +161832,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Re-Analysis and Additional Information Needed to Inform Conclusions. Comment on Halenova et al. Deuterium-Depleted Water as Adjuvant Therapeutic Agent for Treatment of Diet-Induced Obesity in Rats. Molecules 2020, 25, 23",
     "takeaway": "Requests additional information and reanalysis before interpreting a rat study of deuterium-depleted water for diet-induced obesity.",
     "venueLabel": "Molecules (Basel, Switzerland)",
@@ -162043,6 +162786,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Re-analysis of data from a cluster RCT entitled \"health literacy and exercise-focused interventions on clinical measurements in Chinese diabetes patients\"",
     "takeaway": "Reanalyzes data from a clustered trial of health-literacy and exercise interventions in Chinese patients with diabetes.",
     "venueLabel": "EClinicalMedicine",
@@ -164118,6 +164862,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "What does the intervention actually test?",
     "takeaway": "Distinguishes traffic-light food labels from the wider childhood-obesity programs that use them and finds insufficient evidence to isolate the labels’ causal contribution.",
     "venueLabel": "Current developments in nutrition",
@@ -165205,6 +165950,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Double-counting of effect sizes and inappropriate exclusion of studies in \"The influence of vitamin D supplementation on IGF-1 levels in humans: A systematic review and meta-analysis\"",
     "takeaway": "Challenges double-counted effect sizes and excluded studies in a meta-analysis of vitamin D supplementation and insulin-like growth factor 1.",
     "venueLabel": "Ageing research reviews",
@@ -167469,6 +168215,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Getting randomization right",
     "takeaway": "Uses ten real-world examples to explain errors in implementing, analyzing, and reporting randomized studies and how to avoid them.",
     "venueLabel": "International journal of obesity (2005)",
@@ -168536,6 +169283,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Intestinal phosphorus absorption: recent findings in translational and clinical research",
     "takeaway": "Reviews intestinal phosphorus-absorption pathways and differences between laboratory, animal, and human evidence relevant to managing phosphorus in chronic kidney disease.",
     "venueLabel": "Current opinion in nephrology and hypertension",
@@ -169151,6 +169899,7 @@
     "active": true,
     "preprint": false,
     "status": "Open peer review",
+    "hasCorrectionNotice": false,
     "short": "Reviewer Report For: The National Heart, Lung, and Blood Institute data: analyzing published articles that used BioLINCC open access data [version 4; peer review: 2 approved, 1 approved with reservations, 1 not approved]",
     "takeaway": "An open peer review of a study evaluating publications that reused BioLINCC data.",
     "venueLabel": "F1000Research",
@@ -172186,6 +172935,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Science dialogue mapping of knowledge and knowledge gaps related to the effects of dairy intake on human cardiovascular health and disease",
     "takeaway": "Uses dialogue mapping to make expert arguments, assumptions, agreements, and knowledge gaps about dairy intake and cardiovascular health explicit.",
     "venueLabel": "Critical reviews in food science and nutrition",
@@ -172994,6 +173744,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Sex difference analyses under scrutiny",
     "takeaway": "Discusses evidence that many studies use inappropriate statistical analyses when evaluating sex differences in biomedical research.",
     "venueLabel": "eLife",
@@ -173718,6 +174469,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Spin in the abstracts of systematic reviews and meta-analyses: How big is the problem in obesity?",
     "takeaway": "Examines spin in the abstracts of systematic reviews and meta-analyses concerning obesity.",
     "venueLabel": "Obesity (Silver Spring, Md.)",
@@ -177398,6 +178150,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Adverse Effects of Autoclaved Diets on the Progression of Chronic Kidney Disease and Chronic Kidney Disease-Mineral Bone Disorder in Rats",
     "takeaway": "Shows that autoclaving laboratory diets changes diet composition and kidney-disease outcomes in rats, highlighting the importance of standardized experimental diets.",
     "venueLabel": "American journal of nephrology",
@@ -178047,6 +178800,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Apparent duplication of results in multiple publications and incorrect statistical analysis by Abdelbasset et al. requires attention to clarify the effect of exercise in patients with nonalcoholic fatty liver disease",
     "takeaway": null,
     "venueLabel": "Medicine Correspondence Blog",
@@ -179134,6 +179888,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Comparisons of Within-Group Instead of Between-Group Affect the Conclusions. Comment on: \"Changes in Weight and Substrate Oxidation in Overweight Adults Following Isomaltulose Intake during a 12-Week Weight Loss Intervention: A Randomized, Double-Blind, Controlled Trial\". Nutrients 2019, 11(10), 2367",
     "takeaway": "Explains how using within-group rather than between-group comparisons affects conclusions from an isomaltulose weight-loss trial.",
     "venueLabel": "Nutrients",
@@ -181520,6 +182275,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Contrary to the Conclusions Stated in the Paper, Only Dry Fat-Free Mass Was Different between Groups upon Reanalysis. Comment on: \"Intermittent Energy Restriction Attenuates the Loss of Fat-Free Mass in Resistance Trained Individuals. A Randomized Controlled Trial\"",
     "takeaway": "Reanalyzes a trial of intermittent versus continuous energy restriction and reports a between-group difference only in dry fat-free mass.",
     "venueLabel": "Journal of functional morphology and kinesiology",
@@ -183276,6 +184032,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Errors or Irreproducibility in Effect Size Calculations and Incomplete Reporting of Results in \"Systematic Review of the Effects of Blueberry on Cognitive Performance as We Age\"",
     "takeaway": "Identifies effect-size calculation and reporting problems that limit reproducibility of a review of blueberries and cognitive performance during aging.",
     "venueLabel": "The journals of gerontology. Series A, Biological sciences and medical sciences",
@@ -183820,6 +184577,7 @@
     "active": true,
     "preprint": false,
     "status": "Registration",
+    "hasCorrectionNotice": false,
     "short": "How transparent is the reporting and conduct of murine genetic model obesity research: a systematic literature survey",
     "takeaway": "Preregisters a survey of reporting practices in studies using murine genetic models of obesity.",
     "venueLabel": "Open Science Framework",
@@ -185716,6 +186474,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Improving open and rigorous science: ten key future research opportunities related to rigor, reproducibility, and transparency in scientific research",
     "takeaway": "Reports ten research priorities from a workshop on improving rigor, reproducibility, and transparency, including statistical errors, reporting, education, and automated assistance.",
     "venueLabel": "F1000Research",
@@ -186933,6 +187692,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Incorrect design and analysis render conclusion unsubstantiated: comment on \"A digital movement in the world of inactive children: favourable outcomes of playing active video games in a pilot randomized trial\"",
     "takeaway": "Challenges the design and analysis supporting claims about an active-video-game intervention in inactive children.",
     "venueLabel": "European journal of pediatrics",
@@ -189368,6 +190128,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Kidney Disease Progression Does Not Decrease Intestinal Phosphorus Absorption in a Rat Model of Chronic Kidney Disease-Mineral Bone Disorder",
     "takeaway": "Studies phosphorus absorption and balance during kidney-disease progression in rats and finds no reduction in intestinal absorption despite worsening disease.",
     "venueLabel": "Journal of bone and mineral research : the official journal of the American Society for Bone and Mineral Research",
@@ -190552,6 +191313,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Overstated Claims of Efficacy and Safety. Comment On: \"Optimal Nutritional Status for a Well-Functioning Immune System Is an Important Factor to Protect Against Viral Infections\". Nutrients 2020, 12, 1181",
     "takeaway": "Challenges claims about the efficacy and safety of nutritional approaches proposed to support immune function and protect against viral infections.",
     "venueLabel": "Nutrients",
@@ -192148,6 +192910,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Questions on 'Intervention effects of a kindergarten-based health promotion programme on obesity related behavioural outcomes and BMI percentiles'",
     "takeaway": "Raises questions about a kindergarten health-promotion study and its reported effects on obesity-related behaviors and body-mass-index percentiles.",
     "venueLabel": "Preventive medicine reports",
@@ -193745,6 +194508,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "How science corrects itself",
     "takeaway": "Calls for editorial courage and diligence in correcting errors so that science can fulfill its aim of being self-correcting.",
     "venueLabel": "European journal of clinical investigation",
@@ -194757,6 +195521,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Within-group comparisons led to unsubstantiated conclusions in \"Low-phytate wholegrain bread instead of high-phytate wholegrain bread in a total diet context did not improve iron status of healthy Swedish females: a 12-week, randomized, parallel-design intervention Study\"",
     "takeaway": "Explains why within-group comparisons do not substantiate conclusions from a trial of low- versus high-phytate bread and iron status.",
     "venueLabel": "European journal of nutrition",
@@ -197071,6 +197836,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Effect of ovariectomy on the progression of chronic kidney disease-mineral bone disorder (CKD-MBD) in female Cy/+ rats",
     "takeaway": "Tests whether removing the ovaries accelerates kidney disease and bone disorder in female Cy/+ rats, finding no evidence of the hypothesized kidney-disease phenotype.",
     "venueLabel": "Scientific reports",
@@ -198014,6 +198780,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Spin in the abstract in \"Impact of motivational interviewing on outcomes of an adolescent obesity treatment: Results from the MI Values randomized controlled pilot trial\"",
     "takeaway": "Identifies spin in the abstract of a pilot trial of motivational interviewing for adolescent obesity.",
     "venueLabel": "Clinical obesity",
@@ -199136,6 +199903,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "The Implementation of Randomization Requires Corrected Analyses. Comment on “Comprehensive Nutritional and Dietary Intervention for Autism Spectrum Disorder—A Randomized, Controlled 12-Month Trial, Nutrients Nutrients 2018, 10, 369”",
     "takeaway": "Argues that the implementation of randomization requires corrected analyses of a comprehensive dietary intervention trial in autism spectrum disorder.",
     "venueLabel": "Nutrients",
@@ -199612,6 +200380,7 @@
     "isPaper": false,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "The Physiological Relevance of the Adaptive Capacity of Intestinal Phosphorus Absorption",
     "takeaway": "The doctoral dissertation investigates physiological adaptations in phosphorus absorption and balance in humans and experimental rat models.",
     "venueLabel": "Purdue",
@@ -201739,6 +202508,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Effect of dietary phosphorus intake and age on intestinal phosphorus absorption efficiency and phosphorus balance in male rats",
     "takeaway": "Examines phosphorus absorption and balance across ages and dietary phosphorus levels in male rats, finding higher absorption in younger rats but no dietary-level effect on the measured intestinal absorption.",
     "venueLabel": "PloS one",
@@ -202980,6 +203750,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Phosphorus Balance in Adolescent Girls and the Effect of Supplemental Dietary Calcium",
     "takeaway": "Uses a controlled crossover study in adolescent girls to assess phosphorus balance and finds that calcium supplementation did not significantly change phosphorus balance.",
     "venueLabel": "JBMR plus",
@@ -204952,6 +205723,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Diet and Diabetic Kidney Disease: Plant Versus Animal Protein",
     "takeaway": "Reviews evidence on plant-based dietary patterns and protein sources in diabetic kidney disease, emphasizing the need for larger trials with kidney outcomes.",
     "venueLabel": "Current diabetes reports",
@@ -206406,6 +207178,7 @@
     "isPaper": true,
     "active": true,
     "preprint": false,
+    "hasCorrectionNotice": false,
     "short": "Effects of Excessive Dietary Phosphorus Intake on Bone Health",
     "takeaway": "Reviews dietary phosphorus sources, absorption, and the evidence linking excessive phosphorus intake, particularly additives, to bone and mineral metabolism.",
     "venueLabel": "Current osteoporosis reports",
